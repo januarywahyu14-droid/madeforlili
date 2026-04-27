@@ -19,16 +19,16 @@ let settings = {
             image: './image/theend.jpg', // Menggantikan bolsw2.png (Index 0)
         },
         { 
-            image: './image/photos/b1.png', // Menggantikan lhvuck.png (Index 1)
+            image: './image/photos/B1.jpg', // Menggantikan lhvuck.png (Index 1)
         },
 
         // --- Lembar 2 (data-page="1") ---
         { 
-            image: './image/photos/b2.png', // Menggantikan fjr3qh.png (Index 2)
+            image: './image/photos/B2.jpg', // Menggantikan fjr3qh.png (Index 2)
             content: 'Happy Birthday Lili 💗' 
         },
         { 
-            image: './image/photos/b3.png', // Menggantikan 8u5tf7.png (Index 3)
+            image: './image/photos/B3.jpg', // Menggantikan 8u5tf7.png (Index 3)
         },
 
         // --- Lembar 3 (data-page="2") ---
@@ -368,21 +368,21 @@ function initializeDefaultSettings() {
                 image: './image/theend.jpg', // Menggantikan bolsw2.png (Index 0)
             },
             { 
-                image: './image/photos/b1.png', // Menggantikan lhvuck.png (Index 1)
+                image: './image/photos/B1.jpg', // Menggantikan lhvuck.png (Index 1)
             },
 
             // --- Lembar 2 (data-page="1") ---
             { 
-                image: './image/photos/b2.png', // Menggantikan fjr3qh.png (Index 2)
+                image: './image/photos/B2.jpg', // Menggantikan fjr3qh.png (Index 2)
                 content: 'Happy Birthday Lili 💗' 
             },
             { 
-                image: './image/photos/b3.png', // Menggantikan 8u5tf7.png (Index 3)
+                image: './image/photos/B3.jpg', // Menggantikan 8u5tf7.png (Index 3)
             },
 
             // --- Lembar 3 (data-page="2") ---
             { 
-                image: './image/photos/b5.png', // Menggantikan tbutvj.png (Index 4)
+                image: './image/photos/B5.jpg', // Menggantikan tbutvj.png (Index 4)
                 content: 'Wishing you a birthday as beautiful and special as you are. Keep shining bright, Lili!' 
             }
         ]
