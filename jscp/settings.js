@@ -7,10 +7,10 @@ let settings = {
     music: 'music/hbdmusic1.mp3',
     countdown: 3,
     matrixText: 'HAPPYBIRTHDAY',
-    matrixColor1: '#ff69b4', // Màu pink mẫu
-    matrixColor2: '#ff1493', // Màu pink mẫu
-    sequence: 'HAPPY|BIRTHDAY|TO|ANITA|❤',
-    sequenceColor: '#ff69b4', // Màu pink mẫu
+    matrixColor1: '#D4B895', // Màu oak
+    matrixColor2: '#C4A482', // Màu oak
+    sequence: 'HAPPY|BIRTHDAY|DEAREST|LILI|❤',
+    sequenceColor: '#4A3B32', // Màu oak đậm
     gift: './image/happy3.gif',
     enableBook: true,
     pages: [
@@ -25,7 +25,7 @@ let settings = {
         // --- Lembar 2 (data-page="1") ---
         { 
             image: './image/photos/b2.png', // Menggantikan fjr3qh.png (Index 2)
-            content: 'Happy Birthday Sayang 💗' 
+            content: 'Happy Birthday Lili 💗' 
         },
         { 
             image: './image/photos/b3.png', // Menggantikan 8u5tf7.png (Index 3)
@@ -34,7 +34,7 @@ let settings = {
         // --- Lembar 3 (data-page="2") ---
         { 
             image: './image/theend.jpg', // Menggantikan tbutvj.png (Index 4)
-            content: 'As long as you’re smiling, I’m happy. Stay happy, my love.' 
+            content: 'Wishing you a birthday as beautiful and special as you are. Keep shining bright, Lili!' 
         }
     ],
     enableBook: true,
@@ -196,6 +196,12 @@ stopMusicPreview();
 
 // Định nghĩa các mẫu màu sẵn (chỉ 3 mẫu + tùy chỉnh)
 const colorThemes = {
+    oak: {
+        matrixColor1: '#D4B895',
+        matrixColor2: '#C4A482',
+        sequenceColor: '#4A3B32',
+        name: 'Gỗ Sồi Tối Giản'
+    },
     pink: {
         matrixColor1: '#ff69b4',
         matrixColor2: '#ff1493',
@@ -347,15 +353,15 @@ function initializeDefaultSettings() {
         music: './music/hbdmusic1.mp3',
         countdown: 3,
         matrixText: 'HAPPYBIRTHDAY',
-        matrixColor1: '#ff69b4', // Màu pink mẫu
-        matrixColor2: '#ff1493', // Màu pink mẫu
-        sequence: 'HAPPY|BIRTHDAY|TO|ANITA|❤',
-        sequenceColor: '#ff69b4', // Màu pink mẫu
+        matrixColor1: '#D4B895', // Màu oak
+        matrixColor2: '#C4A482', // Màu oak
+        sequence: 'HAPPY|BIRTHDAY|DEAREST|LILI|❤',
+        sequenceColor: '#4A3B32', // Màu oak đậm
         gift: './image/happy3.gif',
         enableBook: true,
         enableHeart: true,
         isSave: false,  
-        colorTheme: 'pink',
+        colorTheme: 'oak',
         pages: [
             // --- Lembar 1 (data-page="0") ---
             { 
@@ -368,7 +374,7 @@ function initializeDefaultSettings() {
             // --- Lembar 2 (data-page="1") ---
             { 
                 image: './image/photos/b2.png', // Menggantikan fjr3qh.png (Index 2)
-                content: 'Happy Birthday Sayang 💗' 
+                content: 'Happy Birthday Lili 💗' 
             },
             { 
                 image: './image/photos/b3.png', // Menggantikan 8u5tf7.png (Index 3)
@@ -377,7 +383,7 @@ function initializeDefaultSettings() {
             // --- Lembar 3 (data-page="2") ---
             { 
                 image: './image/photos/b5.png', // Menggantikan tbutvj.png (Index 4)
-                content: 'As long as you’re smiling, I’m happy. Stay happy, my love.' 
+                content: 'Wishing you a birthday as beautiful and special as you are. Keep shining bright, Lili!' 
             }
         ]
     };
